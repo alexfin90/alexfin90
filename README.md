@@ -54,6 +54,8 @@ A weekly series of short engineering notes, on [my site](https://alexfin90.githu
 - **Campus Party Italia 2019**, Milan: speaker on the Job Factory stage ([TIM's post with photos](https://www.linkedin.com/feed/update/urn:li:activity:6561533202878607362/))
 <!-- TALKS:END -->
 
+<img src="assets/campus-party-2019.jpg" alt="Alessandro speaking on the Job Factory stage at Campus Party Italia 2019 in Milan" width="600">
+
 ## Connect
 
 [Website](https://alexfin90.github.io) · [LinkedIn](https://www.linkedin.com/in/alexfinocchiaro/) · [GitHub](https://github.com/alexfin90)
